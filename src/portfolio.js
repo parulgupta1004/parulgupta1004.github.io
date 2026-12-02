@@ -12,8 +12,8 @@ const greeting = {
   subTitle: "Engineering at Meta",
   subTitle2:
     "Award winner | Responsible AI Engineer | Tech Speaker | Pythonista",
-  subTitle3: "Open source Maintainer, Fairlearn",
-  subTitle4: "Creator, Fair-Seldonian",
+  subTitle3: "Fairlearn maintainer",
+  subTitle4: "Fair-Seldonian creator",
   fairlearnUrl: "https://pypi.org/project/fairlearn/",
   fairSeldonianUrl: "https://pypi.org/project/fair-seldonian/",
   summary:

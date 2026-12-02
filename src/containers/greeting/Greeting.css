@@ -1,65 +1,95 @@
 .greet-main {
-  padding-top: 64px;
-  padding-bottom: 56px;
+  padding-top: clamp(40px, 5vw, 64px);
+  padding-bottom: clamp(44px, 5vw, 64px);
 }
 .greeting-main {
   display: grid;
-  grid-template-columns: 1.05fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: 64px;
 }
+.greeting-text-div {
+  min-width: 0;
+}
+.greeting-text-div > .eyebrow {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+}
 .greeting-text {
-  margin: 12px 0 28px;
+  margin: 0 0 12px;
   color: var(--ink);
-  font-size: clamp(48px, 5.4vw, 68px);
+  font-size: clamp(44px, 4.8vw, 62px);
   font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.04em;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
 }
 .greeting-opening {
-  max-width: 36ch;
-  margin: 0 0 24px;
-  font-size: 20px;
-  line-height: 1.6;
+  max-width: 38ch;
+  margin: 0 0 20px;
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--muted);
 }
 .greeting-roles {
   padding: 0;
 }
 .greeting-text-p {
-  margin: 0 0 14px;
-  font-size: 21px;
-  font-weight: 500;
+  margin: 0 0 20px;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
 }
 .greeting-text-p2 {
-  margin: 5px 0;
-  font-size: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 0;
+  font-size: 16px;
   color: var(--muted);
-  line-height: 1.7;
+  line-height: 1.6;
+}
+.greeting-role-divider {
+  color: var(--border-strong);
 }
 .greeting-roles a {
-  color: var(--ink);
+  color: var(--muted);
+  white-space: nowrap;
   text-decoration-color: var(--border-strong);
   text-underline-offset: 4px;
 }
 .greeting-roles a:hover {
   color: var(--accent);
 }
+.greeting-roles .external-link-label {
+  text-decoration: none;
+}
+.greeting-roles a:hover .external-link-label {
+  text-decoration: underline;
+}
 .greeting-actions {
-  margin-top: 22px;
+  margin-top: 28px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
+  gap: 12px 24px;
 }
 .greeting-image-div {
   margin: 0;
   min-width: 0;
+  width: 100%;
+  max-width: 480px;
+  justify-self: end;
 }
 .portrait-frame {
-  padding: 6px;
+  padding: 0;
   border: 1px solid var(--border);
-  background: var(--surface);
-  border-radius: 3px;
+  overflow: hidden;
+  border-radius: 8px;
 }
 .greeting-image-div img {
   display: block;
@@ -81,24 +111,35 @@
     gap: 28px;
   }
   .greeting-text {
-    font-size: clamp(44px, 10vw, 64px);
+    font-size: clamp(42px, 10vw, 56px);
   }
   .greeting-image-div {
-    max-width: 580px;
+    max-width: 480px;
+    justify-self: start;
   }
 }
-
-.greeting-text-div > .eyebrow {
-  color: var(--accent);
-}
 .greeting-primary {
-  gap: 10px;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
   color: var(--ink);
+  font-weight: 500;
   text-decoration: none;
 }
 .greeting-primary:hover {
   color: var(--accent);
+  border-color: var(--accent);
 }
 .greeting-primary:hover .link-label {
+  text-decoration: underline;
+}
+.greeting-secondary {
+  color: var(--muted);
+}
+.greeting-secondary:hover {
+  color: var(--accent);
   text-decoration: underline;
 }
