@@ -3,5 +3,5 @@ export const navigation = [
   { id: "opensource", label: "Open source" },
   { id: "talks", label: "Talks" },
   { id: "community", label: "Community" },
-  { id: "gallery", label: "Gallery" },
+  { id: "gallery", label: "Recordings" },
 ];

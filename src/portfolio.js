@@ -6,6 +6,8 @@ const greeting = {
   /* Your Summary And Greeting Section */
   username: "Parul Gupta",
   title: "Parul Gupta",
+  openingLine:
+    "I build responsible AI tools and help grow the Python community.",
   subTitle: "Engineering at Meta",
   subTitle2:
     "Award winner | Responsible AI Engineer | Tech Speaker | Pythonista",

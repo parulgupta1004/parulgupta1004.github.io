@@ -33,7 +33,7 @@ export default function Gallery() {
           <VideoCard key={video.id} video={video} />
         ))}
       </div>
-      <Disclosure className="social-archive" summary="Community updates">
+      <Disclosure className="social-archive" summary="Social highlights">
         <div className="social-updates">
           {socialProfiles.map((profile) => (
             <SocialProfilePosts key={profile.name} profile={profile} />

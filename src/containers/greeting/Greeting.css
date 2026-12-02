@@ -16,6 +16,12 @@
   line-height: 1.08;
   letter-spacing: -0.04em;
 }
+.greeting-opening {
+  max-width: 36ch;
+  margin: 0 0 24px;
+  font-size: 20px;
+  line-height: 1.6;
+}
 .greeting-roles {
   padding: 0;
 }

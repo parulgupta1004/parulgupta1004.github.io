@@ -15,6 +15,7 @@ export default function Greeting() {
           <h1 className="greeting-text" id="greeting-title">
             {greeting.title}
           </h1>
+          <p className="greeting-opening">{greeting.openingLine}</p>
           <div className="greeting-roles">
             <p className="greeting-text-p">{greeting.subTitle}</p>
             <p className="greeting-text-p2">
