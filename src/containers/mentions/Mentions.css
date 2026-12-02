@@ -1,0 +1,36 @@
+.mentions-intro {
+  margin: -12px 0 28px;
+  color: var(--muted);
+}
+.mentions-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border);
+}
+.mentions-list > li {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+.mention-meta {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 16px;
+}
+.mention-category {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 500;
+}
+.mention h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.mention-description {
+  max-width: 80ch;
+  margin: 0;
+}

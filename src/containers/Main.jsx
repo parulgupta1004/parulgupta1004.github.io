@@ -5,6 +5,7 @@ import OpenSource from "./opensource/OpenSource";
 import Talks from "./talks/talks";
 import Community from "./community/community";
 import Gallery from "./gallery/gallery";
+import Mentions from "./mentions/Mentions";
 import "./Main.css";
 
 export default function Main() {
@@ -17,6 +18,7 @@ export default function Main() {
         <Talks />
         <Community />
         <Gallery />
+        <Mentions />
       </main>
       <Footer />
     </div>

@@ -10,6 +10,8 @@ Run `npm test` to check the archive, navigation, video playback, and statistics 
 
 The page composition lives in `src/containers/Main.jsx`. Projects, media, navigation, and event history live in `src/data/`; the existing profile settings remain in `src/portfolio.js`. Event descriptions are plain text and link segments, rendered without raw HTML.
 
+The visible “Mentions & features” section follows the talk recordings. Add articles, conference features, and speaker profiles to `src/data/mentions.js`, with a unique ID, title, category (such as “Media feature” or “Speaker profile”), publication, URL, and a brief description of the mention. Include an author and ISO publication date with a display date when available. Keep dated entries in newest-first order, followed by undated profiles.
+
 Shared components in `src/components/` handle external links, section headings, disclosures, project cards, videos, and social post previews. `ExternalLink` owns new-tab behavior and arrow markers; use `showArrow={false}` for the greeting roles, event links, and footer profiles. Use `wrapLabel={false}` for rich previews. Navigation tracking and menu dismissal live in `src/hooks/`.
 
 The `Refresh PyPI stats and deploy` GitHub Actions workflow runs daily at **08:17 UTC**, on source changes pushed to `master`, and on manual requests. It validates the counts, retains dated values for failed requests, tests and builds the site, commits only the updated stats snapshot, and publishes the generated `build/` artifact through GitHub Pages Actions.
