@@ -10,7 +10,7 @@ The regenerated lockfile has no packages marked deprecated and `npm audit` repor
 
 ## Unused source files
 
-The following 43 tracked files are not reached by the production application. `Profile.js` also imports components and a configuration export that no longer exist. These retired components are not built or served.
+The following 41 tracked files are not reached by the production application. `Profile.js` also imports components and a configuration export that no longer exist. These retired components are not built or served.
 
 - `src/.Rhistory`
 - `src/App.css`
@@ -47,11 +47,9 @@ The following 43 tracked files are not reached by the production application. `P
 - `src/components/softwareSkills/SoftwareSkill.js`
 - `src/components/softwareSkills/SoftwareSkill1.js`
 - `src/containers/.Rhistory`
-- `src/containers/community/community.css`
 - `src/containers/profile/Profile.js`
 - `src/containers/projects/Projects.css`
 - `src/containers/projects/Projects.js`
-- `src/containers/talks/talks.css`
 - `src/containers/topbutton/Top.css`
 - `src/containers/topbutton/Top.js`
 - `src/logo.svg`

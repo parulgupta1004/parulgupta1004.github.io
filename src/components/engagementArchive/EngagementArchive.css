@@ -1,0 +1,118 @@
+.talks-section .section-layout,
+.community-section .section-layout {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+.talks-section .section-intro,
+.community-section .section-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 32px;
+  align-items: center;
+}
+.talks-section .section-intro h2,
+.community-section .section-intro h2 {
+  margin: 0;
+}
+.talks-section .talks-count,
+.community-section .section-intro .engagement-total {
+  margin: 0;
+  font-size: 16px;
+}
+.talks-section .talks-count strong,
+.community-section .engagement-total strong {
+  font-size: 30px;
+}
+.talks-section .topic-list,
+.community-section .topic-list {
+  grid-column: 1;
+}
+.talks-section .talks-contact,
+.community-section .engagements-contact {
+  justify-self: end;
+  margin-top: 12px;
+}
+.talks-section .section-layout > .talks-list,
+.community-section .section-layout > .engagements {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.engagement-list.engagement-preview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.talks-section .engagement-preview .engagement-row,
+.community-section .engagement-preview .engagement-row,
+.mentions-section .engagement-preview .engagement-row {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.talks-section .engagement-preview .talk-title,
+.community-section .engagement-preview .engagement-title {
+  font-size: 19px;
+  line-height: 1.5;
+}
+.talks-section .engagement-archive,
+.community-section .engagement-archive,
+.mentions-section .engagement-archive {
+  margin-top: 20px;
+  padding: 0 24px 8px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.talks-section .engagement-archive > .archive-button,
+.community-section .engagement-archive > .archive-button,
+.mentions-section .engagement-archive > .archive-button {
+  margin-top: 0;
+  padding: 16px 0;
+}
+.engagement-year-group {
+  margin-top: 24px;
+}
+@media (max-width: 768px) {
+  .talks-section .section-intro,
+  .community-section .section-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .talks-section .talks-contact,
+  .community-section .engagements-contact {
+    justify-self: start;
+    margin-top: 0;
+  }
+  .talks-section .topic-list,
+  .community-section .topic-list {
+    margin-top: 0;
+  }
+  .engagement-list.engagement-preview {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .talks-section .engagement-preview .engagement-row,
+  .community-section .engagement-preview .engagement-row,
+  .mentions-section .engagement-preview .engagement-row {
+    padding: 20px;
+  }
+  .talks-section .engagement-archive,
+  .community-section .engagement-archive,
+  .mentions-section .engagement-archive {
+    padding-inline: 20px;
+  }
+}
+.engagement-year-title {
+  margin: 0;
+  padding-bottom: 8px;
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}

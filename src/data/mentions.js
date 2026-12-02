@@ -89,3 +89,9 @@ export const mentions = [
       "Speaker profile outlining expertise in AI fairness, machine learning prototyping, Python, and Jupyter notebooks, with contact options for event organizers.",
   },
 ];
+
+export const featuredMentionIds = [
+  "hackernoon-influential-women-ai-2025",
+  "women-in-ai-awards-winners-2025",
+  "dbta-data-summit-ai-fairness-2025",
+];

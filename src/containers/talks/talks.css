@@ -1,98 +1,85 @@
-.container {
-    display: flex;
-    justify-content: center;
+.talks-count {
+  margin: 0 0 20px;
+  font-size: 20px;
+}
+.talks-count strong {
+  color: var(--accent);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.talks-contact {
+  margin-top: 20px;
+}
+.talks-list {
+  padding: 4px 28px 12px;
+  background: #f3f4f1;
+  border-radius: 12px;
+}
+.talks-section .engagement-list {
+  border-top: 0;
+}
+.talks-section .talk-row {
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom-color: #e2e5df;
+}
+.talk-row .engagement-date {
+  font-size: 14px;
+  line-height: 1.7;
+}
+.talk-row .talk-meta {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.talk-role {
+  font-weight: 400;
+}
+.talk-meta a {
+  color: inherit;
+}
+.talks-section .talk-row a[target="_blank"],
+.talk-row .external-link-label {
+  text-decoration: none;
+}
+.talk-row a:hover .external-link-label {
+  text-decoration: underline;
+}
+.talk-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.talk-title a {
+  color: inherit;
+}
+.talk-title a:hover {
+  color: var(--link);
+}
+.talk-row .talk-note {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.talks-section .engagement-archive > .archive-button {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 16px;
+}
+.talks-section .engagement-archive > .archive-button:hover {
+  color: var(--link);
+}
+@media (max-width: 768px) {
+  .talks-list {
+    padding: 0 20px 8px;
   }
-
-  .no_decor{
-    text-decoration: none;
+  .talks-section .talk-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    padding: 20px 0;
   }
-
-  /* Rectangle Card Layout */
-  .rectangle {
-    width: 380px;
-    height: 300px;
-    border-radius: 4px;
-    box-shadow: 0px 20px 50px #d9dbdf;
-    -webkit-transition: all 0.3s ease;
-    -o-transition: all 0.3s ease;
-    transition: all 0.3s ease;
-    margin-top: 50px;
-  }
-  .rectangle:hover {
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
-  }
-
-  .mask {
-    clip: rect(0px, 460px, 220px, 0px);
-    border-radius: 4px;
-    position: absolute;
-  }
-
-  /* Card  Styling */
-  .talk-card-title {
-    color: white;
-    text-align: left;
-    margin-top: 25px;
-    padding: 0px 0px 40px 30px;
-    font-size: 30px;
-    line-height: normal;
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-  }
-  .talk-card-subtitle {
-    margin-top: 35px;
-    text-align: justify;
-    padding-left: 30px;
-    padding-right: 30px;
-    font-size: 16px;
-    color: #7f8287;
-    line-height: 18px;
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-  }
-  .talk-button {
-    background-color: #a066fb;
-    color: white;
-    width: 90px;
-    padding: 10px 18px;
-    border-radius: 3px;
-    text-align: center;
-    text-decoration: none;
-    display: block;
-    margin-top: 20px;
-    font-size: 14px;
-    cursor: pointer;
-  }
-  .card-footer-button-div{
-    display: flex;
-    justify-content: space-around;
-  }
-
-  /* Media Query */
-  @media (max-width: 1380px) {
-    .card-title {
-      font-size: 25px;
-    }
-  }
-  @media (max-width: 768px) {
-    .mask {
-      clip-path: none;
-      position: relative
-    }
-    .talk-card-title {
-      margin-top: 30px;
-    }
-    .talk-card-image {
-      width: 100%;
-    }
-
-    .square {
-      width: 100%;
-      height: auto;
-      padding-bottom: 30px;
-    }
-  }
+}

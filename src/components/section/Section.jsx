@@ -1,7 +1,8 @@
-export function SectionHeading({ id, title, topics = [] }) {
+export function SectionHeading({ id, title, topics = [], children }) {
   return (
     <>
       <h2 id={`${id}-title`}>{title}</h2>
+      {children}
       {topics.length > 0 && (
         <ul className="topic-list" aria-label="Areas of focus">
           {topics.map((topic) => (

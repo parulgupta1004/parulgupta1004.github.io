@@ -8,9 +8,17 @@ Project download counts are dated snapshots from the PyPI Stats API. Run `npm ru
 
 Run `npm test` to check the archive, navigation, video playback, and statistics behavior.
 
-The page composition lives in `src/containers/Main.jsx`. Projects, media, navigation, and event history live in `src/data/`; the existing profile settings remain in `src/portfolio.js`. Event descriptions are plain text and link segments, rendered without raw HTML.
+The page composition lives in `src/containers/Main.jsx`. Projects, media, navigation, and event history live in `src/data/`; the existing profile settings remain in `src/portfolio.js`. Engagement descriptions are structured plain text and links, rendered without raw HTML.
+
+The talks section displays selected engagements from `src/data/engagements.json`, with separate fields for role, event, title, date, and source links. The overall speaking total is maintained independently as `greeting.talkCount` in `src/portfolio.js`. Optional `titleUrl` and `additionalLinks` preserve recordings, talk pages, and recognition links.
+
+Community entries in the same file use an event, source URL, date, and optional role and detail. The community `total` reflects all engagements independently of the selected entries displayed on the site.
+
+Both sections use `featuredIds` to choose and order their three preview entries. Remaining entries appear once in a shared archive grouped by `year`, newest first, and sorted by optional `month` within each year. Keep the display `date` for readers; for commitments spanning multiple years, set `year` to the latest active year and omit `month` when the ending month is unknown.
 
 The visible “Mentions & features” section follows the talk recordings. Add articles, conference features, and speaker profiles to `src/data/mentions.js`, with a unique ID, title, category (such as “Media feature” or “Speaker profile”), publication, URL, and a brief description of the mention. Include an author and ISO publication date with a display date when available. Keep dated entries in newest-first order, followed by undated profiles.
+
+Use `featuredMentionIds` in the same file to select the three featured cards. The remaining mentions use the shared year-grouped archive; their ISO dates determine the year and month, and undated entries appear under “Speaker profiles.”
 
 Shared components in `src/components/` handle external links, section headings, disclosures, project cards, videos, and social post previews. `ExternalLink` owns new-tab behavior and arrow markers; use `showArrow={false}` for the greeting roles, event links, and footer profiles. Use `wrapLabel={false}` for rich previews. Navigation tracking and menu dismissal live in `src/hooks/`.
 

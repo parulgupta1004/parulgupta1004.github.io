@@ -26,7 +26,8 @@ const click = (element) =>
 it("renders all archive entries without needing a JavaScript expansion", () => {
   for (const [section, total] of [
     ["talks", 22],
-    ["community", 30],
+    ["community", 31],
+    ["mentions", 8],
   ]) {
     expect(
       container.querySelectorAll(`#${section} .engagement-row`),
@@ -39,6 +40,63 @@ it("renders all archive entries without needing a JavaScript expansion", () => {
     click(archive.querySelector("summary"));
     expect(archive.open).toBe(false);
   }
+});
+
+it("shows the speaking total separately from the selected talks and preserves source links", () => {
+  const talks = container.querySelector("#talks");
+  expect(talks.querySelector("h2").textContent).toBe("Selected talks");
+  expect(talks.querySelector(".talks-count").textContent).toBe("30+ talks delivered");
+  expect(container.querySelector("#greeting .talks-count")).toBeNull();
+  expect(talks.querySelectorAll(".talk-title")).toHaveLength(22);
+  expect(talks.querySelector(".archive-label-closed").textContent).toBe("View all selected talks");
+  expect(
+    talks.querySelector('a[href="https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping"]'),
+  ).not.toBeNull();
+  expect(talks.querySelector(".talk-note").textContent).toBe("WomenTech Global Awards nomination");
+});
+
+it("previews a range of roles and groups each remaining engagement once by year", () => {
+  const selected = {
+    talks: ["talks-15", "talks-04", "talks-01"],
+    community: ["community-neurips-2026", "community-27", "community-10"],
+  };
+  for (const [id, expectedPreview] of Object.entries(selected)) {
+    const section = container.querySelector(`#${id}`);
+    expect(
+      [...section.querySelectorAll(".engagement-preview .engagement-row")]
+        .map((entry) => entry.dataset.entryId),
+    ).toEqual(expectedPreview);
+    const allIds = [...section.querySelectorAll(".engagement-row")]
+      .map((entry) => entry.dataset.entryId);
+    expect(new Set(allIds).size).toBe(allIds.length);
+    const years = [...section.querySelectorAll(".engagement-year-title")]
+      .map((heading) => Number(heading.textContent));
+    expect(years).toEqual([...years].sort((a, b) => b - a));
+    expect(section.querySelector("details h4")).not.toBeNull();
+  }
+  expect(
+    container.querySelector('#community-archive-2024 + ol .engagement-title').textContent,
+  ).toBe("PyLadies Con 2024");
+  expect(container.querySelector("#community .engagement-total").textContent)
+    .toBe("40+ community engagements");
+});
+
+it("features media and award coverage while keeping all mention links in the grouped archive", () => {
+  const section = container.querySelector("#mentions");
+  expect(
+    [...section.querySelectorAll(".engagement-preview .mention")]
+      .map((entry) => entry.dataset.entryId),
+  ).toEqual([
+    "hackernoon-influential-women-ai-2025",
+    "women-in-ai-awards-winners-2025",
+    "dbta-data-summit-ai-fairness-2025",
+  ]);
+  expect([...section.querySelectorAll(".engagement-year-title")]
+    .map((heading) => heading.textContent)).toEqual(["2025", "2024", "Speaker profiles"]);
+  const profiles = section.querySelector("#mentions-archive-speaker-profiles").parentElement;
+  expect(profiles.querySelectorAll(".mention")).toHaveLength(2);
+  expect(profiles.querySelector("time")).toBeNull();
+  expect(section.querySelectorAll(".mention-title a")).toHaveLength(8);
 });
 
 it("closes the mobile navigation after choosing a section", () => {

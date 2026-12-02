@@ -2,35 +2,58 @@
   margin: -12px 0 28px;
   color: var(--muted);
 }
-.mentions-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--border);
+.mentions-section .engagement-list {
+  border-top: 0;
 }
-.mentions-list > li {
+.mentions-section .mention {
+  display: block;
   padding: 24px 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom-color: #e2e5df;
 }
-.mention-meta {
-  margin: 0 0 12px;
+.mention .mention-meta {
+  margin: 0 0 4px;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 14px;
 }
-.mention-category {
+.mention .mention-category {
   margin: 0 0 8px;
   color: var(--accent);
   font-size: 15px;
   font-weight: 500;
 }
-.mention h3 {
+.mention-title {
   margin: 0 0 8px;
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1.4;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
-.mention-description {
+.mention .mention-description {
   max-width: 80ch;
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.mention-title a {
+  color: inherit;
+}
+.mentions-section .mention a[target="_blank"],
+.mention .external-link-label {
+  text-decoration: none;
+}
+.mention a:hover .external-link-label {
+  text-decoration: underline;
+}
+.mention-title a:hover {
+  color: var(--link);
+}
+.mention .mention-byline {
   margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.mentions-section .engagement-archive > .archive-button {
+  color: var(--muted);
+  font-size: 16px;
 }

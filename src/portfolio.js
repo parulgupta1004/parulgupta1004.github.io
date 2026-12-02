@@ -8,6 +8,7 @@ const greeting = {
   title: "Parul Gupta",
   openingLine:
     "I build responsible AI tools and help grow the Python community.",
+  talkCount: "30+",
   subTitle: "Engineering at Meta",
   subTitle2:
     "Award winner | Responsible AI Engineer | Tech Speaker | Pythonista",
