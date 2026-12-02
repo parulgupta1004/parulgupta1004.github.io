@@ -179,7 +179,7 @@ it("preserves the external-arrow exceptions for events, greeting roles, and foot
   expect(links.length).toBeGreaterThan(0);
   for (const link of links) {
     const withoutArrow = link.closest(
-      ".engagement-list, .greeting-roles, .footer-links",
+      ".engagement-list, .greeting-roles, .footer-links, .project-contribution",
     );
     expect(link.getAttribute("data-external-arrow")).toBe(
       withoutArrow ? "false" : "true",

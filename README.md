@@ -10,6 +10,12 @@ Run `npm test` to check the archive, navigation, video playback, and statistics 
 
 The page composition lives in `src/containers/Main.jsx`. Projects, media, navigation, and event history live in `src/data/`; the existing profile settings remain in `src/portfolio.js`. Engagement descriptions are structured plain text and links, rendered without raw HTML.
 
+Open-source card icons are local PNG versions of the [Fairlearn project favicon](https://raw.githubusercontent.com/fairlearn/fairlearn/main/docs/_static/images/fairlearn-favicon.ico) and [Python website favicon](https://www.python.org/static/favicon.ico). Fair-Seldonian uses an “FS” initials placeholder; replace its `initials` field with a `logo` path in `src/data/projects.js` when a project logo is available.
+
+The CPython card includes a dated membership count for the official Python triage team. Refresh `teamStats` in `src/data/projects.js` from all pages of the GitHub API `orgs/python/teams/python-triage/members` endpoint using an authorized GitHub account; the team roster may require sign-in. This snapshot is separate from the automated PyPI download refresh.
+
+Project contribution text uses `{ text, href? }` segments in `src/data/projects.js` to link supporting work inline without adding more card actions.
+
 The talks section displays selected engagements from `src/data/engagements.json`, with separate fields for role, event, title, date, and source links. The overall speaking total is maintained independently as `greeting.talkCount` in `src/portfolio.js`. Optional `titleUrl` and `additionalLinks` preserve recordings, talk pages, and recognition links.
 
 Community entries in the same file use an event, source URL, date, and optional role and detail. The community `total` reflects all engagements independently of the selected entries displayed on the site.
