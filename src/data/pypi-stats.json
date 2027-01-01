@@ -1,12 +1,12 @@
 {
   "fairlearn": {
-    "lastMonth": 156764,
-    "asOf": "2026-12-31",
+    "lastMonth": 156295,
+    "asOf": "2027-01-01",
     "source": "https://pypistats.org/packages/fairlearn"
   },
   "fair-seldonian": {
     "lastMonth": 41,
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "source": "https://pypistats.org/packages/fair-seldonian"
   }
 }
